@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2; /*Fondo gris claro */
+}
+
+header {
+    background-color: #333333; /* Fondo oscuro */
+    color: #FFFFFF;            /* Texto blanco */
+    text-align: center;
+    padding: 15px;
+    position: fixed; /* Permite que el encabezado quede fijo arriba */
+    top: 0;
+    left: 0;
+    width: 100%;     /* Ocupa todo el ancho */
+
+}
+
+main {
+    margin-top: 100px; /* Deja espacio debajo del encabezado fijo */
+    text-align: center;
+}
+
+.caja {
+    width: 40%;
+    background-color: #AD3E09; /* Azul claro */
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid #808080; /* Borde gris oscuro */
+    border-radius: 10px;
+}
+
+/* Caja izquierda */
+.izquierda {
+    float: left; /* Se alinea a la izquierda */
+}
+
+/* Caja derecha */
+.derecha {
+    float: right; /* Se alinea a la derecha */
+}
+
+footer {
+    clear: both; /*Obliga a que el pie  quede debajo de las cajas flotantes */
+    background-color: #333333;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+
+}
+
+h2 {
+    display: inline-block; /* El titulo se ajusta al contenido */
+    background-color: #006400;
+    color: #FFFFFF;
+    padding: 5px;
+    border-radius: 5px;
+}
